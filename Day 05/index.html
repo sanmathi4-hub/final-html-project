@@ -1,0 +1,150 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+  <fieldset>
+   <legend>Personal Details</legend>
+   <form>
+    <table>
+    <tr>
+     <td><label for="fname">First Name</label></td>
+     <td><input type="text"
+        placeholder="E:Anusikha"
+        required
+        name="fname"
+        id="fname"
+      /></td>
+      </tr>
+      <tr>
+        <td><label for="Sname">Surname</label></td>
+      <td><input
+        type="text"
+        placeholder="Ex:N"
+        required
+        name="surname"
+        id="surname"
+      /></td>
+      </tr>
+      <tr>
+      <td><label for="Mobnum">Mobile Number</label></td>
+     <td><input
+        type="tel"
+        name="mobile number"
+        id="mobile number"
+        placeholder="Ex:9327384664"
+        required
+      /></td>
+      </tr>
+      <tr>
+      <td><label for="Email">Email</label></td>
+      <td><input
+        type="Email"
+        name="Email"
+        id="Email"
+        placeholder="Ex:anusikhan84@gmail.com"
+        required
+      /></td>
+      </tr>
+      <tr>
+      <td><label for="Password">Password</label></td>
+      <td><input
+        type="Password"
+        placeholder="min 5 characters"
+        required
+        name="password"
+        id="password"
+      /></td></tr>
+      <tr>
+      <td><label for="cpassword">Confirm password</label></td>
+      <td><input
+        type="cpassword"
+        placeholder="min 5 characters"
+        required
+        name="cpassword"
+        id="cpassword"
+      /></td>
+    </tr>
+    <tr>
+      <td><label for="dob">DOB</label></td>
+      <td><input
+        type="date"
+        name="Date of birth"
+        id="Date of birth"
+        required
+      /></td>
+    </tr>
+    <tr>
+     <td><label for="age">Age</label></td>
+      <td><input
+        type="number"
+        name="age"
+        id="age"
+        min="18"
+        max="65"
+        placeholder="18"
+        required/></td>
+      </tr>
+      <tr>
+      <td><label for="gender">Gender</label></td>
+      <td><input type="radio" value="male" name="gender" id="gender" />Male
+      <input type="radio" value="female" name="gender" id="gender" />Female
+      <input type="radio" value="Others"name="gender" id="gender"/>Others
+    </td>
+      </tr>
+    <tr>
+      <td><label for="selection">Select Country</label></td>
+      <td><select name="Country" id="Country">
+        <option value="">India</option>
+        <option value="">Germany</option>
+        <option value="">USA</option></select></td>
+    </tr>
+    <tr>
+     <td><label for="upload">Upload Picture</label></td>
+     <td><input type="file" /></td>
+    </tr>
+    </form>
+    </table>
+    </fieldset>
+    <tr>
+     <td><input type="submit"/></td>
+     <td><input type="reset"/></td>
+     </tr>
+    
+  </body>
+</html>
+      <fieldset>
+        <legend>Course Details</legend>
+        <label for="Selection">Select course</label>
+        <select name="course" id="course">
+          <option value="">Python full stack</option>
+          <option value="">Java full stack</option>
+          <option value="">c</option>
+          <option value="">c++</option></select
+        ><br />
+        <label for="delivery mode">delivery mode</label>
+        <input
+          type="checkbox"
+          value="online"
+          name="delivery mode"
+          id="delivery mode"
+        />Online
+        <input
+          type="checkbox"
+          value="offline"
+          name="delivery mode"
+          id="delivery mode"
+        />Offline<br />
+        <label for="institute name ">Institute Name</label>
+        <input type="text" name="Institute Name" id="Institute Name" /><br />
+        <label for="Comments">Comments</label><br />
+        <textarea name="" id="" rows="5" cols="5"></textarea>
+      </fieldset>
+    </form>
+  </body>
+</html>
